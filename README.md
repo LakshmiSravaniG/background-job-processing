@@ -86,7 +86,7 @@ The deployed API allows users to:
 
 The following architecture diagram represents the complete workflow of the application:
 
-![Background Job Processing Architecture](architecture.png)
+![Background Job Processing Architecture](screenshots/architecture.png)
 
 
 ### Architecture Flow
@@ -329,17 +329,17 @@ Response:
 
 ## Swagger UI - Create Job
 
-![Create Job](swagger1.png)
+![Create Job](screenshots/swagger1.png)
 
 
 ## Swagger UI - Job Status
 
-![Job Status](swagger2.png)
+![Job Status](screenshots/swagger2.png)
 
 
 ## Completed Job Response
 
-![Completed Job](swagger3.png)
+![Completed Job](screenshots/swagger3.png)
 
 ---
 

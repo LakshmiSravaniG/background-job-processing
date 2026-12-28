@@ -65,13 +65,13 @@ The application is deployed using **Render**.
 ## Live API
 
 ```
-https://your-render-url.onrender.com
+https://background-job-processing.onrender.com
 ```
 
 ## Swagger Documentation
 
 ```
-https://your-render-url.onrender.com/docs
+https://background-job-processing.onrender.com/docs
 ```
 
 The deployed API allows users to:
@@ -437,6 +437,4 @@ Future:
 
 # 👩‍💻 Author
 
-**Your Name**
-
-Python | FastAPI | REST API Developer
+Lakshmi Sravani G

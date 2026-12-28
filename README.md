@@ -86,8 +86,7 @@ The deployed API allows users to:
 
 The following architecture diagram represents the complete workflow of the application:
 
-![Background Job Processing Architecture](screenshots/architecture.png)
-
+![Background Job Processing Architecture](screenshot/architecture.png)
 
 ### Architecture Flow
 
@@ -227,9 +226,9 @@ Example Response:
 
 ```json
 {
-    "id":1,
-    "status":"pending",
-    "result":null
+  "id": 1,
+  "status": "pending",
+  "result": null
 }
 ```
 
@@ -251,9 +250,9 @@ Example Response:
 
 ```json
 {
-    "id":1,
-    "status":"completed",
-    "result":"Job 1 completed successfully"
+  "id": 1,
+  "status": "completed",
+  "result": "Job 1 completed successfully"
 }
 ```
 
@@ -295,11 +294,11 @@ The application contains one database table:
 
 ## Jobs Table
 
-| Column | Type | Description |
-|---|---|---|
-| id | Integer | Unique job identifier |
-| status | String | Current job status |
-| result | String | Processing output |
+| Column | Type    | Description           |
+| ------ | ------- | --------------------- |
+| id     | Integer | Unique job identifier |
+| status | String  | Current job status    |
+| result | String  | Processing output     |
 
 ---
 
@@ -319,7 +318,7 @@ Response:
 
 ```json
 {
-    "detail":"Job not found"
+  "detail": "Job not found"
 }
 ```
 
@@ -329,17 +328,15 @@ Response:
 
 ## Swagger UI - Create Job
 
-![Create Job](screenshots/swagger1.png)
-
+![Create Job](screenshot/swagger1.png)
 
 ## Swagger UI - Job Status
 
-![Job Status](screenshots/swagger2.png)
-
+![Job Status](screenshot/swagger2.png)
 
 ## Completed Job Response
 
-![Completed Job](screenshots/swagger3.png)
+![Completed Job](screenshot/swagger3.png)
 
 ---
 
